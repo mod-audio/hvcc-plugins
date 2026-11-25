@@ -177,7 +177,8 @@
     rdfs:comment "Freezer sample and hold notes or chords with infinite sustain" ;
 
     doap:name "Freezer" ;
-    mod:brand "BattNotIncluded" ;
+    doap:license <http://spdx.org/licenses/ISC.html> ;
+    mod:brand "Jacube" ;
     mod:label "Freezer" ;
 
     doap:maintainer [
