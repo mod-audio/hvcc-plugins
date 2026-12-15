@@ -1,0 +1,230 @@
+.mod-pedal-WOW .TapeAnim.off{
+    background-image: url(/resources/TapeAnim.gif{{{ns}}});
+    background-repeat: no-repeat;
+    background-size: 203px 133px;
+    position: absolute;
+    left: 66px;
+    top: 123px;
+    width: 203px;
+    height: 133px;
+	z-index: -40;
+}
+.mod-pedal-WOW .TapeAnimImg{
+    background-image: url(/resources/tape.png{{{ns}}});
+    background-repeat: no-repeat;
+    background-size: 203px 133px;
+    position: absolute;
+    left: 66px;
+    top: 123px;
+    width: 203px;
+    height: 133px;
+	z-index: -45;
+}
+.mod-pedal-WOW .mod-switch.bg{
+    background-image: url(/resources/bg.png{{{ns}}});
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: auto 380px;
+    width: 672px;
+    height: 380px;
+    border-radius: 10px;
+	z-index: 5;
+}
+.mod-pedal-WOW .mod-switch.bg.off{
+    background-position: center left;
+}
+.mod-pedal-WOW .mod-switch.bg.on{
+    background-position: center right;
+}
+.mod-pedal-WOW .mod-switch.button_link{
+    background-image: url(/resources/link_button.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: 60px 13px;
+    width: 60px;
+    height: 13px;
+	position: absolute;
+	z-index: 50;
+	left: 493px;
+	top: 359px;
+}
+.mod-pedal-WOW .mod-pedal-knob-env{
+    background-image: url(/resources/knob_env.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 28px;
+    height: 28px;
+    width: 28px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 45;
+}
+.mod-pedal-WOW .mod-pedal-knob-short{
+    background-image: url(/resources/knob_short.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 56px;
+    height: 56px;
+    width: 56px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 40;
+}
+
+.mod-pedal-WOW .mod-pedal-knob-shape{
+    background-image: url(/resources/knob_shape.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 56px;
+    height: 56px;
+    width: 56px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 40;
+}
+.mod-pedal-WOW .mod-pedal-knob-long{
+    background-image: url(/resources/knob_long.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 56px;
+    height: 56px;
+    width: 56px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 40;
+}
+.mod-pedal-WOW .mod-pedal-knob-shape.wow_shape_knob{
+	left: 284px;
+	top: 36px;
+}
+.mod-pedal-WOW .mod-pedal-knob-shape.fluttter_shape_knob{
+	left: 284px;
+	top: 158px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.delay_knob{
+	left: 284px;
+	top: 280px;
+}
+.mod-pedal-WOW .mod-pedal-knob-short.wow_d_knob{
+	left: 387px;
+	top: 36px;
+}
+.mod-pedal-WOW .mod-pedal-knob-short.flutter_d_knob{
+	left: 387px;
+	top: 158px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.feedback_knob{
+	left: 387px;
+	top: 280px;
+}
+.mod-pedal-WOW .mod-pedal-knob-short.wow_s_knob{
+	left: 490px;
+	top: 36px;
+}
+.mod-pedal-WOW .mod-pedal-knob-short.flutter_s_knob{
+	left: 490px;
+	top: 158px;
+}
+.mod-pedal-WOW .mod-pedal-knob-short.offset_knob{
+	left: 490px;
+	top: 280px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.saturate_knob{
+	left: 593px;
+	top: 36px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.wet_knob{
+	left: 593px;
+	top: 158px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.dry_knob{
+	left: 593px;
+	top: 280px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.offset_knob{
+	left: 490px;
+	top: 280px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.saturate_knob{
+	left: 593px;
+	top: 36px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.wet_knob{
+	left: 593px;
+	top: 158px;
+}
+.mod-pedal-WOW .mod-pedal-knob-long.dry_knob{
+	left: 593px;
+	top: 280px;
+}
+
+
+.mod-pedal-WOW .mod-pedal-knob-env.wow_d_env_knob{
+	left: 401px;
+	top: 49px;
+}
+.mod-pedal-WOW .mod-pedal-knob-env.flutter_d_env_knob{
+	left: 401px;
+	top: 172px;
+}
+.mod-pedal-WOW .mod-pedal-knob-env.wow_s_env_knob{
+	left: 504px;
+	top: 49px;
+}
+.mod-pedal-WOW .mod-pedal-knob-env.flutter_s_env_knob{
+	left: 504px;
+	top: 172px;
+}
+
+
+.mod-pedal-WOW .switch-class {
+    background-image: url(/resources/switch.png{{{ns}}});
+    position: absolute;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: 108 132px;
+    cursor: pointer;
+    height: 66px;
+    width: 108px;
+	left: 65px;
+	top: 275px;	
+	z-index: 40;
+}
+.mod-pedal-WOW .switch-class.on {
+    background-position:top center;
+}
+.mod-pedal-WOW .switch-class.off {
+    background-position:bottom center;
+}
+
+.mod-pedal-WOW .mod-toggle {
+    background-image: url(/resources/tap.png{{{ns}}});
+    position: absolute;
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    background-size: auto 56px;
+    cursor: pointer;
+    height: 56px;
+    width: 64px;
+	left: 177px;
+	top: 280px;	
+	z-index: 40;
+}
+.mod-pedal-WOW .mod-toggle-inv {
+    background-image: url(/resources/inv.png{{{ns}}});
+    position: absolute;
+    background-repeat: no-repeat;
+    background-size: auto 23px;
+    cursor: pointer;
+    height: 23px;
+    width: 38px;
+	z-index: 45;
+}
+.mod-pedal-WOW .mod-toggle-inv.wow_invert {
+	left: 298px;
+	top: 110px;	
+}
+.mod-pedal-WOW .mod-toggle-inv.futter_invert {
+	left: 298px;
+	top: 232px;	
+}

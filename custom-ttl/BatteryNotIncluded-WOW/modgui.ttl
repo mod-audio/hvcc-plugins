@@ -1,0 +1,12 @@
+@prefix modgui: <http://moddevices.com/ns/modgui#> .
+@prefix lv2:    <http://lv2plug.in/ns/lv2core#> .
+
+<urn:hvcc:WOW>
+    modgui:gui [
+        modgui:resourcesDirectory <modgui> ;
+        modgui:iconTemplate <modgui/icon-wow.html> ;
+        modgui:stylesheet <modgui/stylesheet-wow.css> ;
+        modgui:screenshot <modgui/screen.png> ;
+        modgui:thumbnail <modgui/thumbnail_wow.png> ;
+        modgui:discussionURL <https://forum.mod.audio/t/wow-wow-flutter/10604> ;
+    ] .
