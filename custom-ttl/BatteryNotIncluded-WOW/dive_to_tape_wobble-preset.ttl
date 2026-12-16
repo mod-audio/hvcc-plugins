@@ -1,0 +1,105 @@
+@prefix lv2:   <http://lv2plug.in/ns/lv2core#> .
+@prefix pset:  <http://lv2plug.in/ns/ext/presets#> .
+@prefix state: <http://lv2plug.in/ns/ext/state#> .
+
+<dive_to_tape_wobble-preset>
+	a pset:Preset ;
+	lv2:appliesTo <urn:hvcc:WOW> ;
+	lv2:port [
+		lv2:symbol "cross_feedback" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "delay" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "drops" ;
+		pset:value 100.0
+	] , [
+		lv2:symbol "drops_speed" ;
+		pset:value 5000.0
+	] , [
+		lv2:symbol "dry" ;
+		pset:value 0.002232
+	] , [
+		lv2:symbol "env_source" ;
+		pset:value 1.0
+	] , [
+		lv2:symbol "feedback" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "flanged" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "flanges" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "flutter_d" ;
+		pset:value 16.2165184
+	] , [
+		lv2:symbol "flutter_d_env" ;
+		pset:value -1000.0
+	] , [
+		lv2:symbol "flutter_s" ;
+		pset:value 1.25
+	] , [
+		lv2:symbol "flutter_s_env" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "fluttter_shape" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "futter_shape_invert" ;
+		pset:value -1.0
+	] , [
+		lv2:symbol "hipass" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "lowpass" ;
+		pset:value 20000.0
+	] , [
+		lv2:symbol "noise" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "offset" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "offset_link" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "saturate" ;
+		pset:value 0
+	] , [
+		lv2:symbol "saturate_bright" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "saturate_dry" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "saturate_wet" ;
+		pset:value 1.0
+	] , [
+		lv2:symbol "tap_tempo" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "wet" ;
+		pset:value 1.0
+	] , [
+		lv2:symbol "wow_d" ;
+		pset:value 14.7209816
+	] , [
+		lv2:symbol "wow_d_env" ;
+		pset:value -668.52679443
+	] , [
+		lv2:symbol "wow_s" ;
+		pset:value 1.12723196
+	] , [
+		lv2:symbol "wow_s_env" ;
+		pset:value 0.0
+	] , [
+		lv2:symbol "wow_shape" ;
+		pset:value 1.0
+	] , [
+		lv2:symbol "wow_shape_invert" ;
+		pset:value -1.0
+	] .
+

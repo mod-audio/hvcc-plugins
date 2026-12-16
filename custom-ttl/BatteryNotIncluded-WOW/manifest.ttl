@@ -1,0 +1,56 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:hvcc:WOW>
+    a lv2:Plugin ;
+    lv2:binary <WOW_dsp.so> ;
+    rdfs:seeAlso <WOW_dsp.ttl> ,
+        <modgui.ttl>  .
+
+<default-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "Default" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <default-preset.ttl> .
+
+<delay-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "delay" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <delay-preset.ttl> .
+
+<old_walkman-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "old_walkman" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <old_walkman-preset.ttl> .
+
+<overdrive-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "overdrive" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <overdrive-preset.ttl> .
+
+<dive_to_tape_wobble-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "dive_to_tape_wobble" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <dive_to_tape_wobble-preset.ttl> .
+	
+<delay_flanger-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "delay_flanger" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <delay_flanger-preset.ttl> .
+	
+<delay_dirty-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "delay_dirty" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <delay_dirty-preset.ttl> .
+	
+<delay_head_offset-preset>
+    a <http://lv2plug.in/ns/ext/presets#Preset> ;
+    <http://lv2plug.in/ns/lv2core#appliesTo> <urn:hvcc:WOW> ;
+    <http://www.w3.org/2000/01/rdf-schema#label> "delay_head_offset" ;
+    <http://www.w3.org/2000/01/rdf-schema#seeAlso> <delay_head_offset-preset.ttl> .
