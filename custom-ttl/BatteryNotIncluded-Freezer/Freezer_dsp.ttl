@@ -57,6 +57,7 @@
         lv2:index 3 ;
         lv2:name "attack" ;
         lv2:symbol "attack" ;
+        pg:group <urn:hvcc:Freezer#group_envelope> ;
         lv2:default 100 ;
         lv2:minimum 0 ;
         lv2:maximum 2000 ;
@@ -66,6 +67,7 @@
         lv2:index 4 ;
         lv2:name "current step" ;
         lv2:symbol "current_step" ;
+        pg:group <urn:hvcc:Freezer#group_sample> ;
         lv2:default 1 ;
         lv2:minimum 1 ;
         lv2:maximum 6 ;
@@ -76,6 +78,7 @@
         lv2:index 5 ;
         lv2:name "decay" ;
         lv2:symbol "decay" ;
+        pg:group <urn:hvcc:Freezer#group_envelope> ;
         lv2:default 100 ;
         lv2:minimum 0 ;
         lv2:maximum 2000 ;
@@ -85,6 +88,7 @@
         lv2:index 6 ;
         lv2:name "decay x10" ;
         lv2:symbol "decay_x10" ;
+        pg:group <urn:hvcc:Freezer#group_envelope> ;
         lv2:default 1 ;
         lv2:minimum 1 ;
         lv2:maximum 10 ;
@@ -95,6 +99,7 @@
         lv2:index 7 ;
         lv2:name "dry" ;
         lv2:symbol "dry" ;
+        pg:group <urn:hvcc:Freezer#group_mix> ;
         lv2:default 1 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -104,6 +109,7 @@
         lv2:index 8 ;
         lv2:name "freeze" ;
         lv2:symbol "freeze" ;
+        pg:group <urn:hvcc:Freezer#group_freeze> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -114,6 +120,7 @@
         lv2:index 9 ;
         lv2:name "layers number" ;
         lv2:symbol "layers_number" ;
+        pg:group <urn:hvcc:Freezer#group_layers> ;
         lv2:default 1 ;
         lv2:minimum 1 ;
         lv2:maximum 6 ;
@@ -124,6 +131,7 @@
         lv2:index 10 ;
         lv2:name "layers volume" ;
         lv2:symbol "layers_volume" ;
+        pg:group <urn:hvcc:Freezer#group_layers> ;
         lv2:default 0.8 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -133,6 +141,7 @@
         lv2:index 11 ;
         lv2:name "mode" ;
         lv2:symbol "mode" ;
+        pg:group <urn:hvcc:Freezer#group_freeze> ;
         lv2:default 0 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -151,6 +160,7 @@
         lv2:index 12 ;
         lv2:name "sample length" ;
         lv2:symbol "sample_length" ;
+        pg:group <urn:hvcc:Freezer#group_sample> ;
         lv2:default 1 ;
         lv2:minimum 0.2 ;
         lv2:maximum 1 ;
@@ -160,6 +170,7 @@
         lv2:index 13 ;
         lv2:name "speed" ;
         lv2:symbol "speed" ;
+        pg:group <urn:hvcc:Freezer#group_sample> ;
         lv2:default 1 ;
         lv2:minimum 0 ;
         lv2:maximum 2 ;
@@ -169,6 +180,7 @@
         lv2:index 14 ;
         lv2:name "wet" ;
         lv2:symbol "wet" ;
+        pg:group <urn:hvcc:Freezer#group_mix> ;
         lv2:default 1 ;
         lv2:minimum 0 ;
         lv2:maximum 1 ;
@@ -187,3 +199,34 @@
 
     lv2:microVersion 0 ;
     lv2:minorVersion 0 .
+
+# Port groups
+<urn:hvcc:Freezer#group_freeze>
+    a pg:InputGroup ;
+    lv2:symbol "freeze" ;
+    lv2:name "Freeze" ;
+    lv2:index 0 .
+
+<urn:hvcc:Freezer#group_envelope>
+    a pg:InputGroup ;
+    lv2:symbol "envelope" ;
+    lv2:name "Envelope" ;
+    lv2:index 1 .
+
+<urn:hvcc:Freezer#group_layers>
+    a pg:InputGroup ;
+    lv2:symbol "layers" ;
+    lv2:name "Layers" ;
+    lv2:index 2 .
+
+<urn:hvcc:Freezer#group_mix>
+    a pg:InputGroup ;
+    lv2:symbol "mix" ;
+    lv2:name "Mix" ;
+    lv2:index 3 .
+
+<urn:hvcc:Freezer#group_sample>
+    a pg:InputGroup ;
+    lv2:symbol "sample" ;
+    lv2:name "Sample" ;
+    lv2:index 4 .
