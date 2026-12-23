@@ -1,0 +1,12 @@
+@prefix modgui: <http://moddevices.com/ns/modgui#> .
+@prefix lv2:    <http://lv2plug.in/ns/lv2core#> .
+
+<urn:hvcc:Arcade>
+    modgui:gui [
+        modgui:resourcesDirectory <modgui> ;
+        modgui:iconTemplate <modgui/icon.html> ;
+        modgui:stylesheet <modgui/stylesheet.css> ;
+        modgui:screenshot <modgui/screen.png> ;
+        modgui:thumbnail <modgui/thumbnail.png> ;
+        modgui:discussionURL <https://forum.mod.audio/t/arcade-bitcrusher/10980> ;
+    ] .
