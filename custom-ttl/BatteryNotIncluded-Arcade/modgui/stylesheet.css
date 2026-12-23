@@ -1,0 +1,116 @@
+.mod-pedal-arcade {
+    background-image: url(/resources/bg.png{{{ns}}});
+    width: 672px;
+    height: 553px;
+}
+.mod-pedal-arcade .switch-class {
+    background-image: url(/resources/power.png{{{ns}}});
+    position: absolute;
+    background-position: top left;
+    background-repeat: no-repeat;
+    background-size: 74 36px;
+    cursor: pointer;
+    width: 37px;
+    height: 36px;
+	left: 555px;
+	top: 26px;	
+	z-index: 40;
+}
+.mod-pedal-arcade .switch-class.on {
+    background-position:top left;
+}
+.mod-pedal-arcade .switch-class.off {
+    background-position:top right;
+}
+
+
+.mod-pedal-arcade .mod-pedal-knob{
+    background-image: url(/resources/knob.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 62px;
+    width: 62px;
+    height: 62px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 40;
+}
+.mod-pedal-arcade .mod-pedal-knob.filter_knob{
+	left: 545px;
+	top: 134px;
+}
+.mod-pedal-arcade .mod-pedal-knob.dry_knob{
+	left: 545px;
+	top: 255px;
+}
+.mod-pedal-arcade .mod-pedal-knob.wet_knob{
+	left: 545px;
+	top: 372px;
+}
+.mod-pedal-arcade .mod-pedal-knob.tempo_knob{
+	left: 380px;
+	top: 372px;
+}
+.mod-pedal-arcade .mod-pedal-knob.stutter_repeats_knob{
+	left: 380px;
+	top: 134px;
+}
+.mod-pedal-arcade .mod-pedal-knob.stutter_speed_knob{
+	left: 380px;
+	top: 255px;
+}
+.mod-pedal-arcade .mod-pedal-knob.sapmle_rate_knob{
+	left: 63px;
+	top: 255px;
+}
+.mod-pedal-arcade .mod-pedal-knob.bit_rate_knob{
+	left: 63px;
+	top: 134px;
+}
+
+
+
+.mod-pedal-arcade .mod-pedal-switch {
+    background-image: url(/resources/switch.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 87px;
+    width: 35px;
+    height: 87px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 40;
+}
+.mod-pedal-arcade .mod-pedal-switch.stutter_order_switch {
+	left: 204px;
+	top: 236px;
+}
+.mod-pedal-arcade .mod-pedal-switch.stutter_mute_in_switch {
+	left: 204px;
+	top: 353px;
+}
+.mod-pedal-arcade .mod-pedal-switch.stutter_mode_switch {
+	left: 203px;
+	top: 118px;
+}
+.mod-pedal-arcade .mod-pedal-switch.serial_paralel_switch {
+	left: 39px;
+	top: 351px;
+}
+
+
+.mod-pedal-arcade .mod-pedal-slider {
+    background-image: url(/resources/slider.png{{{ns}}});
+    cursor: pointer;
+    background-repeat: no-repeat;
+    background-size: auto 62px;
+    width: 618px;
+    height: 62px;
+    margin: 0 auto;
+	position: absolute;
+	z-index: 40;
+}
+.mod-pedal-arcade .mod-pedal-slider.pitch_slider {
+	left: 26px;
+	top: 472px;
+}
