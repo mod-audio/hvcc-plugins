@@ -7,3 +7,11 @@
   all 12 controls grouped; loads on the board. Draft PR #5. Nothing published; still beta in the store.
 - `edc28c2`: `modgui:discussionURL <https://forum.mod.audio/t/freezer-freeze-your-tone-forever/10848>` (angle brackets,
   not quoted). Rebuilt for the Dwarf and installed: mod-ui returns the discussionURL, 5 groups still listed.
+
+## 2026-12-28 — João (MacBook) — Freezer: manual with Jacube's high-resolution art
+- Branch `joao/freezer-manual` (from `joao/freezer-port-groups`), `docs/freezer/`. Text: Paulo's manual, unchanged, from
+  the HTML preview (his Markdown source is not in our repos, so `manual.md` was rebuilt from it; compared word by word:
+  only the version and the edition differ). Version 1.0 (Jacube's OK), December 2026 edition.
+- All pictures redrawn at 3x from Jacube's `freezer_modgui_hires.zip` (`make_images.py`); jacks from MOD UI (1x art).
+- Built with Paulo's builder (`212147e`) through `build_manual.py`. Not online, no `modgui:documentation` yet; the TTL
+  still says 0.0. Jacube's hi-res files are not in the plugin's modgui.

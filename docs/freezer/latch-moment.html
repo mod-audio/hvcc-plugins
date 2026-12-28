@@ -1,0 +1,33 @@
+<style>
+.fz-modes{--fz-ink:#eaf6ff;--fz-dim:#9db8cc;--fz-ice:#8fd0ff;--fz-rec:#ff8a6b;background:#0e2233;color:var(--fz-ink);border-radius:14px;padding:16px;margin:20px 0;font-size:14px;line-height:1.35}
+.fz-modes h4{margin:0 0 8px;color:var(--fz-ink);font-size:15px}
+.fz-modes h4+div{margin-bottom:2px}
+.fz-modes p strong{color:var(--fz-ink)}
+.fz-block+.fz-block{margin-top:18px;border-top:1px solid #25435a;padding-top:14px}
+.fz-row{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:center;margin:6px 0}
+.fz-row span{color:var(--fz-dim);font-size:13px}
+.fz-track{position:relative;height:20px;background:#16324a;border-radius:4px;overflow:hidden}
+.fz-track i{position:absolute;top:0;bottom:0;left:var(--a);width:var(--w)}
+.fz-foot i{background:var(--fz-ink)}
+.fz-rec i{background:var(--fz-rec)}
+.fz-sound i{background:var(--fz-ice)}
+.fz-latch i{clip-path:polygon(0 100%,13% 0,100% 0,100% 100%)}
+.fz-moment i{clip-path:polygon(0 100%,13% 0,74% 0,100% 100%)}
+.fz-modes p{margin:8px 0 0;color:var(--fz-dim);font-size:13px}
+</style>
+<div aria-label="Timelines. Latch: a short tap; recording starts when the footswitch is released and lasts one second; the frozen sound fades in and stays. Moment: recording starts when the footswitch is pressed; the sound fades in, stays while the footswitch is held and fades out after release." class="fz-modes" role="img">
+<div class="fz-block">
+<h4>Latch: tap and let go</h4>
+<div class="fz-row"><span>Footswitch</span><div class="fz-track fz-foot"><i style="--a:5%;--w:5%"></i></div></div>
+<div class="fz-row"><span>Records</span><div class="fz-track fz-rec"><i style="--a:10%;--w:23%"></i></div></div>
+<div class="fz-row"><span>You hear</span><div class="fz-track fz-sound fz-latch"><i style="--a:10%;--w:90%"></i></div></div>
+<p>Recording starts when you <strong>release</strong>. The frozen sound stays until the next tap or a long press.</p>
+</div>
+<div class="fz-block">
+<h4>Moment: hold it down</h4>
+<div class="fz-row"><span>Footswitch</span><div class="fz-track fz-foot"><i style="--a:5%;--w:66%"></i></div></div>
+<div class="fz-row"><span>Records</span><div class="fz-track fz-rec"><i style="--a:5%;--w:23%"></i></div></div>
+<div class="fz-row"><span>You hear</span><div class="fz-track fz-sound fz-moment"><i style="--a:5%;--w:89%"></i></div></div>
+<p>Recording starts when you <strong>press</strong>. The sound fades out (Decay) when you release.</p>
+</div>
+</div>
