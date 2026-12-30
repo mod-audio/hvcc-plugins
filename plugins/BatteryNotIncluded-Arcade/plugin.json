@@ -1,0 +1,19 @@
+{
+    "dpf": {
+        "project": true,
+        "description": "Arcade bitcrusher will takes you back to the year where video games grew up.",
+        "license": "ISC",
+        "maker": "Jacube",
+        "midi_input": 0,
+        "midi_output": 0,
+        "plugin_formats": [
+            "clap",
+            "jack",
+            "lv2_sep",
+            "vst2",
+            "vst3"
+        ],
+        "lv2_info": "lv2:DistortionPlugin",
+        "enable_modgui": true
+    }
+}
