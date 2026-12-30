@@ -1,6 +1,6 @@
 # Freezer — User Manual
 
-Freezer, by **Jacube**, records one second of what you play and loops it smoothly, so a note or a chord **sustains for as long as you want** while you play on top of it. It can hold one frozen sound, stack several as layers, or keep building one on top of another.
+Freezer, by **Jakub Velcl (Jacube)**, records one second of what you play and loops it smoothly, so a note or a chord **sustains for as long as you want** while you play on top of it. It can hold one frozen sound, stack several as layers, or keep building one on top of another.
 
 It has one audio input and one audio output (mono), and runs on **MOD Dwarf, MOD Duo X and MOD Duo**.
 
@@ -12,7 +12,7 @@ It has one audio input and one audio output (mono), and runs on **MOD Dwarf, MOD
 
     ![The switch pointing to LATCH](images/switch-latch.webp)
 
-3. **Play a chord, tap the footswitch and let the chord ring.** On screen, click the footswitch. On the unit, see [Using a footswitch](#using-a-footswitch).
+3. **Play a chord, tap the footswitch quickly and let the chord ring.** On screen, click the footswitch. On the unit, see [Using a footswitch](#using-a-footswitch).
 
     ![Tap the footswitch](images/tap.webp)
 
@@ -25,6 +25,11 @@ It has one audio input and one audio output (mono), and runs on **MOD Dwarf, MOD
 5. **Tap again** with a new chord to replace the frozen one.
 
 6. **Stop it:** press and **hold** the footswitch for more than one second.
+
+> [!IMPORTANT] Tap quickly, do not hold
+> In LATCH, a press longer than a second **stops** the sound instead of freezing it. If nothing seems to happen, try a shorter tap.
+
+<!-- -->
 
 > [!IMPORTANT] Keep the note ringing for one second
 > Freezer records what comes **after** your tap, not what you played before it. If the note stops or you mute it during that second, the silence becomes part of the loop and you hear it pulse.
@@ -66,13 +71,15 @@ It has one audio input and one audio output (mono), and runs on **MOD Dwarf, MOD
 ```embed:latch-moment.html
 ```
 
+![Latch, then Moment, as you play (illustration)](images/freezer-modes.webp)
+
 ### Latch
 
 ![The switch pointing to LATCH](images/switch-latch.webp)
 
 | You do | Freezer does |
 | ----- | ----- |
-| Tap (shorter than 1 second) | Records the next second and plays it. A sound already frozen fades out, or stays as a [layer](#layers). |
+| **Quick tap** (shorter than 1 second) | Records the next second and plays it. A sound already frozen fades out, or stays as a [layer](#layers). |
 | Hold for more than 1 second | Stops the frozen sound and **erases every layer**. |
 
 The stop is quick: the sound is gone less than a second after the one-second point, even with a long DECAY. For long fade-outs, use Moment.
@@ -97,6 +104,8 @@ Moving the switch while a sound is frozen does not stop it.
 Turn **LAYERS** to choose how many freezes you hear, and **VOL** to set the older ones.
 
 ![LAYERS at 3, with the VOL knob](images/layers-3.webp)
+
+![LAYERS at 1, 3 and ∞, one freeze after another (illustration)](images/freezer-layers.webp)
 
 ### 1 to 5 layers
 
@@ -154,25 +163,32 @@ Freezer keeps your last **six** recordings, in steps 1 to 6. Each new freeze goe
 1. On the pedalboard, open Freezer's **settings** (gear) button.
 2. Click the **assignment button** of the control **freeze**.
 3. In *Assign to*, choose **Device**, and pick a footswitch.
-4. Leave *Mode* at **Momentary On**, which is how the dialog comes, and save.
+4. Set *Mode* to match how you want to play, and save:
 
-> [!IMPORTANT] Keep it momentary for Latch mode
-> Latch mode expects a footswitch that is on only while your foot is down. Assigned as *Latching*, the first stomp does not freeze anything: the second one does, and only if it comes within a second; later than that, it stops the sound. In Moment mode, *Latching* works as on and off: one stomp freezes, the next releases.
+| You want | Freezer's switch | Footswitch *Mode* | How it works |
+| ----- | ----- | ----- | ----- |
+| **A new chord with each tap** | LATCH | **Momentary On** (how the dialog comes) | **Tap quickly** to freeze, tap again to replace it, hold for more than a second to stop. |
+| **Simple on and off** | MOMENT | **Latching** | The first press freezes, the second fades the sound out. |
+| **Sound only while your foot is down** | MOMENT | **Momentary On** | Press and hold to freeze, release to fade out. |
+
+> [!IMPORTANT] LATCH does not go with a Latching footswitch
+> The names are alike, but Freezer's LATCH needs a **Momentary On** footswitch. With a *Latching* one, the first press does not freeze anything. The second one does, but only if it comes within a second; later than that, it stops the sound.
 
 The other controls, such as WET, LAYERS or the mode switch, can be assigned in the same way.
 
 ## 6. Starting points
 
-Adjust by ear from here. Controls not listed stay as they start.
+Most of these come as **presets**: open Freezer's **settings** (gear) button and pick one. Then adjust by ear. Controls not listed stay as they start.
 
-| Goal | Settings |
-| ----- | ----- |
-| Hold a chord and play over it | Latch, LAYERS 1, ATTACK and DECAY about a quarter of the way up, WET a little below DRY |
-| Chords that melt into each other | Latch, LAYERS 1, ATTACK and DECAY at maximum, decay x10 on |
-| Build a chord note by note | Latch, LAYERS 5, VOL at maximum, WET about halfway |
-| A cloud that keeps evolving | Latch, LAYERS ∞, VOL about two thirds, WET about halfway |
-| Swell while your foot is down | Moment, LAYERS 1, ATTACK and DECAY at maximum |
-| Drone under your playing | Latch, LAYERS 1, speed 0.5 |
+| Goal | Preset | Settings |
+| ----- | ----- | ----- |
+| Hold a chord and play over it | **Hold a Chord** | Latch, LAYERS 1, ATTACK and DECAY about a quarter of the way up, WET a little below DRY |
+| Chords that melt into each other | **Melting Chords** | Latch, LAYERS 1, ATTACK and DECAY at maximum, decay x10 on |
+| Build a chord note by note | **Note by Note** | Latch, LAYERS 5, VOL at maximum, WET about halfway |
+| A cloud that keeps evolving | **Evolving Cloud** | Latch, LAYERS ∞, VOL about two thirds, WET about halfway |
+| Swell while your foot is down | – | Moment, LAYERS 1, ATTACK and DECAY at maximum |
+| Drone under your playing | **Octave Drone** | Latch, LAYERS 1, speed 0.5 |
+| A softer octave, in front of your playing | **Octave Bed** | Latch, LAYERS 1, ATTACK and DECAY about a quarter of the way up, DRY about halfway, speed 0.5 |
 
 ## 7. Questions
 
@@ -204,7 +220,7 @@ No. The controls are saved, the recordings are not: after the pedalboard is load
 
 | Item | Value |
 | ----- | ----- |
-| Author | Jacube |
+| Author | Jakub Velcl (Jacube) |
 | Audio | 1 input, 1 output |
 | Devices | MOD Dwarf, MOD Duo X, MOD Duo |
 | Recording | 1 second per freeze, six kept in memory |

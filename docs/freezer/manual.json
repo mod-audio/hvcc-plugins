@@ -1,6 +1,6 @@
 {
   "title": "Freezer",
-  "eyebrow": "Jacube · Plugin manual",
+  "eyebrow": "Jakub Velcl (Jacube) · Plugin manual",
   "tagline": "Freeze your tone forever.",
   "subtitle": "Samples a note or a chord and holds it with infinite sustain, for MOD Dwarf, MOD Duo X and MOD Duo",
   "badges": ["Latch and Moment", "Up to 5 layers, or infinite", "Mono"],
