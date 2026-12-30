@@ -1,0 +1,19 @@
+{
+    "dpf": {
+        "project": true,
+        "description": "The WOW tries to imitate the effect we know from tape players called wow and flutter.",
+        "license": "ISC",
+        "maker": "Jacube",
+        "midi_input": 0,
+        "midi_output": 0,
+        "plugin_formats": [
+            "clap",
+            "jack",
+            "lv2_sep",
+            "vst2",
+            "vst3"
+        ],
+        "lv2_info": "lv2:ModulatorPlugin",
+        "enable_modgui": true
+    }
+}
