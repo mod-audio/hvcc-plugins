@@ -1,5 +1,6 @@
 .mod-pedal-freezer {
     background-image: url(/resources/bg.png{{{ns}}});
+    background-size: 258px 482px;
     width: 258px;
     height: 482px;
 }
@@ -77,7 +78,7 @@ left: 235px;
     position: absolute;
     background-position: top center;
     background-repeat: no-repeat;
-    background-size: 106 35px;
+    background-size: 106px 35px;
     cursor: pointer;
     height: 35px;
     width: 53px;

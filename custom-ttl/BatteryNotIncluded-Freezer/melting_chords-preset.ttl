@@ -1,0 +1,39 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<melting_chords-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Melting Chords" ;
+    lv2:port [
+        lv2:symbol "attack" ;
+        pset:value 2000
+    ] , [
+        lv2:symbol "decay" ;
+        pset:value 2000
+    ] , [
+        lv2:symbol "decay_x10" ;
+        pset:value 10
+    ] , [
+        lv2:symbol "dry" ;
+        pset:value 1
+    ] , [
+        lv2:symbol "layers_number" ;
+        pset:value 1
+    ] , [
+        lv2:symbol "layers_volume" ;
+        pset:value 0.8
+    ] , [
+        lv2:symbol "mode" ;
+        pset:value 0
+    ] , [
+        lv2:symbol "sample_length" ;
+        pset:value 1
+    ] , [
+        lv2:symbol "speed" ;
+        pset:value 1
+    ] , [
+        lv2:symbol "wet" ;
+        pset:value 1
+    ] .
