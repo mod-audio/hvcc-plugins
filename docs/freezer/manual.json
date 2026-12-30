@@ -1,0 +1,19 @@
+{
+  "title": "Freezer",
+  "eyebrow": "Jakub Velcl (Jacube) · Plugin manual",
+  "tagline": "Freeze your tone forever.",
+  "subtitle": "Samples a note or a chord and holds it with infinite sustain, for MOD Dwarf, MOD Duo X and MOD Duo",
+  "badges": ["Latch and Moment", "Up to 5 layers, or infinite", "Mono"],
+  "edition": "User manual · December 2026 edition",
+  "version": "v1.0",
+  "hero": "images/freezer-cover.webp",
+  "brand": "#1d4766",
+  "brand2": "#0b1c2c",
+  "accent": "#1b658f",
+  "accentDark": "#9fd8ff",
+  "colors": ["#b9e0ff", "#6fb8ec", "#2f86c6"],
+  "links": [
+    {"label": "Forum thread", "url": "https://forum.mod.audio/t/freezer-freeze-your-tone-forever/10848"},
+    {"label": "Source code", "url": "https://github.com/mod-audio/hvcc-plugins/tree/main/plugins/BatteryNotIncluded-Freezer"}
+  ]
+}

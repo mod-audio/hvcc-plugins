@@ -7,9 +7,7 @@
         modgui:iconTemplate <modgui/icon.html> ;
         modgui:stylesheet <modgui/stylesheet.css> ;
         modgui:screenshot <modgui/screen.png> ;
-        modgui:thumbnail <modgui/thumbnail.png> ;        
-    
-
-	
-	
-	] .
+        modgui:thumbnail <modgui/thumbnail.png> ;
+        modgui:documentation <modgui/manual.html> ;
+        modgui:discussionURL <https://forum.mod.audio/t/freezer-freeze-your-tone-forever/10848> ;
+    ] .

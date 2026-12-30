@@ -1,0 +1,51 @@
+@prefix lv2:  <http://lv2plug.in/ns/lv2core#> .
+@prefix pset: <http://lv2plug.in/ns/ext/presets#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<urn:hvcc:Freezer>
+    a lv2:Plugin ;
+    lv2:binary <Freezer_dsp.so> ;
+    rdfs:seeAlso <Freezer_dsp.ttl> ,
+        <modgui.ttl> .
+
+<default-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Default" ;
+    rdfs:seeAlso <default-preset.ttl> .
+
+<hold_a_chord-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Hold a Chord" ;
+    rdfs:seeAlso <hold_a_chord-preset.ttl> .
+
+<melting_chords-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Melting Chords" ;
+    rdfs:seeAlso <melting_chords-preset.ttl> .
+
+<note_by_note-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Note by Note" ;
+    rdfs:seeAlso <note_by_note-preset.ttl> .
+
+<evolving_cloud-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Evolving Cloud" ;
+    rdfs:seeAlso <evolving_cloud-preset.ttl> .
+
+<octave_drone-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Octave Drone" ;
+    rdfs:seeAlso <octave_drone-preset.ttl> .
+
+<octave_bed-preset>
+    a pset:Preset ;
+    lv2:appliesTo <urn:hvcc:Freezer> ;
+    rdfs:label "Octave Bed" ;
+    rdfs:seeAlso <octave_bed-preset.ttl> .
